@@ -161,6 +161,9 @@ bindsym $mod+Shift+0 move container to workspace number $ws10 ; workspace $ws10
 bindsym $mod+period workspace next
 bindsym $mod+comma workspace prev
 
+bindsym $mod+Tab workspace next
+bindsym $mod+Shift+Tab workspace prev
+
 bindsym $mod+Shift+period move container to workspace next
 bindsym $mod+Shift+comma  move container to workspace prev
 
@@ -216,13 +219,16 @@ assign [class="firefox"] $ws2
 assign [class="browser"] $ws2
 assign [class="[Bb]rave"] $ws2
 assign [class="Vivaldi"] $ws3
-assign [class="Spotify"] $ws4
-assign [class="discord"] $ws4
+# assign [class="Spotify"] $ws4
+# assign [class="discord"] $ws4
 assign [class="[Jj]ellyfin"] $ws8
 assign [class="Virt-manager"] $ws9
 assign [class="Obsidian"] $ws10
 for_window [title="[Yy]azi"] move to workspace 4
 for_window [class="mpv"] move to workspace 8
+for_window [class="Spotify"] move to scratchpad
+for_window [class="discord"] move to scratchpad
+for_window [class="feishin"] move to scratchpad
 
 exec_always --no-startup-id bash -c 'killall -9 polybar ;polybar main'
 exec_always --no-startup-id feh --bg-fill ~/Pictures/Wallpapers/images/default.png

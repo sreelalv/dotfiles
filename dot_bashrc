@@ -48,5 +48,5 @@ eval "$(fzf --bash)"
 eval "$(zoxide init bash)"
 
 if [[ ":$PATH:" != *":$HOME/.local/bin:"* ]]; then
-export PATH="$PATH:$HOME/.local/bin"
+  export PATH="$PATH:$HOME/.local/bin"
 fi
